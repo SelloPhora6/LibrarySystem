@@ -1,0 +1,37 @@
+package librarymanagementsystem;
+
+import java.util.*;
+public class Main {
+
+
+
+  public static void main(String[] args) {
+
+    System.out.println("Library Management System!");
+    Scanner input = new Scanner(System.in);
+    boolean blnContinue = true;
+    Library library = new Library();
+    while (blnContinue) {
+      System.out.println("What action would you like to perform : " + "\n" + "" + "1: Add new book "
+          + "\n" + "2: Add new Member" + "\n" + "3: Member Menu");
+
+      String option = input.nextLine();
+
+      switch (option) {
+        case "1":
+          library.addBook();
+          break;
+        case "2":
+          library.addMember();
+          break;
+        case "3":
+      
+        default:
+      }
+
+      // switch(input)
+    }
+  }
+
+ 
+}
