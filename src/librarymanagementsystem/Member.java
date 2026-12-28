@@ -13,22 +13,26 @@ public class Member {
     id = memId;
   }
   public Member(){}
-  // Methods
-
-  public String borrowBook(Book book) {
-    if (book.isAvailable() == false) {
-      return "Book is unavailable... ";
-    } else {
-      book.borrowBook();
-      books.add(book);
-      borrowedBooks= books.size();
-
-      return "Book successfully  borrowed";
-    }
+  // getter and setters  
+  public String getName() {
+	return name;
   }
-
-  public void returnBook(Book book) {
-    books.remove(book);
-    book.returnBook();
+  
+  public String getId() {
+	return id;
   }
-}
+  //get the number of borrowed books
+  public int getBorrowedBooks() {
+	return borrowedBooks;
+  }
+  
+  //will use to see the list of the borrowed books.
+  public ArrayList<Book> getBooks() {
+	return books;
+  }
+  
+
+ }
+
+  
+

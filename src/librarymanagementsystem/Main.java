@@ -12,8 +12,8 @@ public class Main {
     boolean blnContinue = true;
     Library library = new Library();
     while (blnContinue) {
-      System.out.println("What action would you like to perform : " + "\n" + "" + "1: Add new book "
-          + "\n" + "2: Add new Member" + "\n" + "3: Member Menu");
+      System.out.println("What action would you like to perform : " + "\n" + "1: Add new book "
+          + "\n" + "2: Add new Member" + "\n" + "3:Loan Options" +"\n"+ "4:Exit");
 
       String option = input.nextLine();
 
@@ -25,11 +25,17 @@ public class Main {
           library.addMember();
           break;
         case "3":
-      
-        default:
+      library.loanOptions();
+        case "4":
+          System.out.println("System shutdown," +
+                  "Goodbye...");
+          blnContinue=false;
+          break;
+          default:
       }
 
-      // switch(input)
+      // switch(input), The borrow book function might have a problem , it finds the book and does not display the correct message
+      
     }
   }
 
