@@ -1,8 +1,8 @@
 package librarymanagementsystem;
-import librarymanagementsystem.Library;
+
 
 public class Loan {
-	private Library library = new Library();
+	Library library = new Library();
 private String bookTitle;
 private String loanee; //Might use it to track who borrowed the book ;
 private	int duration;
@@ -27,10 +27,10 @@ Passing the whole Book object is generally better here. You already look the boo
 		  //check if the book exist
 		  Book book  = library.searchBooks(bookTitle);
 		  if(book==null) {
-			  System.out.println("Book not found in the Libary Database");
+			  System.out.println("Book not found in the Library Database");
 		  }else{
 			 //check if the book is available for borrow;
-			 if(book.isAvailable()==true) {	 
+			 if(book.isAvailable()) {
 				  System.out.println("Book is available for borrow, please return it after  : "+duration +" days");
 				  //TODO : record the loanee.Change the state is avail after borrow
 
