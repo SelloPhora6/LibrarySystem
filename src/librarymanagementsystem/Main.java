@@ -1,6 +1,7 @@
 package librarymanagementsystem;
 
-import java.util.*;
+import java.util.Scanner;
+
 public class Main {
 
 
@@ -26,12 +27,14 @@ public class Main {
           break;
         case "3":
       library.loanOptions();
+      break;
         case "4":
           System.out.println("System shutdown," +
                   "Goodbye...");
           blnContinue=false;
           break;
           default:
+             blnContinue=false;
       }
 
       // switch(input), The borrow book function might have a problem , it finds the book and does not display the correct message
