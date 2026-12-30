@@ -18,29 +18,12 @@ public class Book {
     
   }
   // getters and setters
-  public void setName(String name) {
-    this.name = name;
-  }
-
-  public void setAuthor(String author) {
-    this.author = author;
-  }
-  public  void setAvailability(boolean isAvail){
-    available=isAvail;
-}
-  public String getName() {
-    return name;
-  }
-
-  public String getAuthor() {
-    return author;
-  }
-
+  public  void setAvailability(boolean isAvail){available=isAvail;}
+  public String getName() {return name;}
+  public String getAuthor() {return author;}
   public String  getIsbn(){return isbn;}
-
- 
-  public  boolean isAvailable(){return available;}
-  public  void displayInfo(){
+  public boolean isAvailable(){return available;}
+  public void displayInfo(){
         System.out.println("----Book Info----");
         System.out.println("Title : " + getName());
         System.out.println("Author : "+getAuthor());

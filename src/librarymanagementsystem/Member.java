@@ -5,35 +5,23 @@ import java.util.ArrayList;
 public class Member {
   private String name;
   private String id;
-  private int borrowedBooks;
-  private ArrayList<Book> books = new ArrayList<>();
-
+  private Role role;
 
   //TODO: validate the members name and id
   public Member(String name, String id) {
     this.name = name;
-   this.id = id;
+    this.id = id;
   }
-  public Member(){}
+
   // getter and setters  
-  public String getName() {
-	return name;
-  }
-  public String getId() {
-	return id;
-  }
-  public void setName(String name){
-    this.name=name;
-  }
-  public void setId(String id){this.id =id;}
-  //get the number of borrowed books
-  public int getBorrowedBooks() {
-	return borrowedBooks;
-  }
-  
-  //will use to see the list of the borrowed books.
-  public ArrayList<Book> getBooks() {
-	return books;
+  public String getName() {return name;}
+  public String getId() {return id;}
+  public Role getRole() {return role;}
+  public void setRole(Role role){this.role =role;}
+
+  //Function to display the member's info after registering.
+  public void displayMember(){
+      System.out.println("Member name : " + getName());
   }
   
 /*TODO: member borrow/return books

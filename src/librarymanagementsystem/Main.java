@@ -3,12 +3,10 @@ package librarymanagementsystem;
 import java.util.Scanner;
 
 public class Main {
-
-
-
   public static void main(String[] args) {
 
     System.out.println("Library Management System!");
+    //TODO: find a way to recognize who is using the system and then show appropriate menu;
     Scanner input = new Scanner(System.in);
     boolean blnContinue = true;
     Library library = new Library();
