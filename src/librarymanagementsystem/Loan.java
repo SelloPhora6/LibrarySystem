@@ -1,20 +1,29 @@
 package librarymanagementsystem;
 
 
+import java.time.LocalDate;
+
 public class Loan {
-	Library library = new Library();
-private String bookTitle;
-private String loanee; //Might use it to track who borrowed the book ;
-private	int duration;
-	
+	private Book book;
+	private Member member;
+    private	int duration;
+	private LocalDate borrowDate;
+	private boolean returned;
+
 // Constructors for Loans
 	public Loan() {}
 	public Loan(String title ,int duration) {
 		bookTitle=title;
 	     this.duration=duration;
-		
+
 	}
-	 // Methods
+
+	public Loan(Book book, Member member, int duration) {
+		this.book=book;
+		this.member= member;
+		this.duration = duration;
+	}
+	// Methods
 
 	  public void borrowBook(){
 
@@ -41,7 +50,26 @@ Passing the whole Book object is generally better here. You already look the boo
 		  }
 		  
 		  }
-	 /* public void returnBook(){Book.isA=false}*/
+
+	public void displayLoanInfo() {
+	}
+
+	public Book getBook() {
+		return this.book;
+	}
+
+	public Member getMember() {
+		return member;
+	}
+	public int getDuration() {
+		return duration;
+	}
+
+	public boolean isReturned() {
+		return returned;
+	}
+	 //TODO:  calculate the due date from the borrow time and DURATIONS
+	public void dueDate(){};
 }
 
 //not sure if  I should just take the title of the book being borrowed and use it  for the loan 
